@@ -1,2 +1,2 @@
 * [[Permissions]]
-* [[Translations]]
+* [[Supported Languages]]
